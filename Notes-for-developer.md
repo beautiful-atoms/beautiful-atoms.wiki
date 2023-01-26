@@ -11,3 +11,9 @@ GroupInput = modifier.node_group.nodes[0]
 for att in default_GroupInput:
     GroupInput.outputs.new(type=att[1], name=att[0])
 ```
+
+For the socket, the identifier is also updated.
+```
+>>> [i.identifier for i in bpy.data.node_groups['Geometry Nodes'].nodes['Sample Index'].inputs]
+['Geometry', 'Value_Float', 'Value_Int', 'Value_Vector', 'Value_Color', 'Value_Bool', 'Index']
+```
