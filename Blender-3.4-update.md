@@ -3,9 +3,7 @@
 New updates from Blender 3.4
 
 ## Node
-the Transfer Attribute node has been removed and split into multiple more specific nodes.
-
-Node `GeometryNodeAttributeTransfer` needs to be replaced by node `GeometryNodeInputIndex`
+The Transfer Attribute node has been removed and split into multiple more specific nodes. So, node `GeometryNodeAttributeTransfer` needs to be replaced by node `GeometryNodeInputIndex`
 
 ##  Python API
 On Group sockets, please see https://developer.blender.org/T103150
