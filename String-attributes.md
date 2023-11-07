@@ -1,1 +1,0 @@
-A string socket of the `GroupInput` can only be a single string, and can not use the string attributes. That's why we use `species_index` and compare it with an integer.
