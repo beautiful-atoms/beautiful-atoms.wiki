@@ -15,6 +15,8 @@ Use `bpy` and `batoms` in a Python script.
 ```python
 import bpy, addon_utils
 addon_utils.enable("batoms")
+# remove default Cube and so on.
+bpy.ops.wm.read_factory_settings(use_empty=True)
 #
 from batoms import Batoms
 h2o = Batoms("h2o",
