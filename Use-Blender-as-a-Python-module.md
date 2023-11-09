@@ -14,11 +14,12 @@ Use `bpy` and `batoms` in a Python script.
 
 ```python
 import bpy, addon_utils
-addon_utils.enable("batoms")
+from batoms import Batoms
 # remove default Cube and so on.
 bpy.ops.wm.read_factory_settings(use_empty=True)
-#
-from batoms import Batoms
+
+# enable batoms
+addon_utils.enable("batoms")
 h2o = Batoms("h2o",
             species = ["O", "H", "H"],
             positions= [[0, 0, 0], [0, -0.76, -0.6], [0, 0.76, -0.6]])
